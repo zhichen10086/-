@@ -1,0 +1,39 @@
+{
+  "name": "expense_entry",
+  "description": "打开记账页面",
+  "trigger_keywords": [
+    "记账",
+    "daily expense"
+  ],
+  "actions": [
+    {
+      "kind": "hotkey",
+      "args": {
+        "keys": [
+          "ctrl",
+          "l"
+        ]
+      }
+    },
+    {
+      "kind": "type",
+      "args": {
+        "text": "https://example.com/expense"
+      }
+    },
+    {
+      "kind": "hotkey",
+      "args": {
+        "keys": [
+          "enter"
+        ]
+      }
+    },
+    {
+      "kind": "wait",
+      "args": {
+        "seconds": 2
+      }
+    }
+  ]
+}
